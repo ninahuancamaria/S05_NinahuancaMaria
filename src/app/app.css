@@ -1,0 +1,24 @@
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #eef7ff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(49, 106, 179, 0.18);
+  text-align: center;
+}
+
+h1 {
+  color: #1c4f8a;
+}
+
+.totales {
+  margin: 20px 0;
+  font-weight: 600;
+  color: #2b6fb8;
+}
+
+.totales p {
+  margin: 0;
+}
+

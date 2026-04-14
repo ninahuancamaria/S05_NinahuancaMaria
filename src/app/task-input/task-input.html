@@ -1,0 +1,5 @@
+<div class="input-container">
+  <input [(ngModel)]="nuevaTarea" placeholder="Escribe una tarea">
+  <button [disabled]="!nuevaTarea.trim()" (click)="agregar()">Agregar</button>
+</div>
+<p class="error" *ngIf="nuevaTarea && !nuevaTarea.trim()">No se permite tarea vacía.</p> 

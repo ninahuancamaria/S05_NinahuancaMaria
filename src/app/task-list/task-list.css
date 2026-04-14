@@ -1,0 +1,48 @@
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: linear-gradient(135deg, #d9eeff, #b2dbff);
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: translateX(5px);
+}
+
+.acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.acciones button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.acciones .check {
+  background: #4a90ff;
+  color: white;
+}
+
+.acciones .eliminar {
+  background: #6ec0f7;
+  color: white;
+}
+
+.completada {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
